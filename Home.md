@@ -6,7 +6,7 @@ The code is modular. It uses file readers to gather information from the source 
 
 64 bit audio files are [supported](https://github.com/AMoody/projecttrans/wiki/64-bit-audio-files).
 
-If you want to use this software you should check the licensing information.
+If you want to use this software you should check the [licensing information](https://github.com/AMoody/projecttrans/wiki/Licensing-information).
 
 ## File readers
 ### Ardour
