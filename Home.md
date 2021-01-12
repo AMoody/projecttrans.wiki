@@ -4,7 +4,7 @@ It can convert an ardour (http://ardour.org/) project in to an AES31 (http://www
 
 The code is modular. It uses file readers to gather information from the source file which is stored in an internal temporary database. A file writer is then used to save this data out to a file in the required format and process the audio files too if they're available.
 
-64 bit audio files are supported.
+64 bit audio files are [supported](https://github.com/AMoody/projecttrans/wiki/64-bit-audio-files).
 
 If you want to use this software you should check the licensing information.
 
